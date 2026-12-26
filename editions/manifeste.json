@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-26-15h00",
+  "libelle": "samedi 26 décembre 2026, 15 h",
+  "total": 2,
+  "date": "2026-12-26",
+  "heure": 15,
+  "minute": 0,
+  "horaire": "15 h",
+  "jour": 26,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "samedi",
+  "pdf": "pdf/2026-12-26-15h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "La trente-quatrième édition de la Foire de la production algérienne se tient du 17 au 26 décembre au Palais des expositions des Pins Maritimes à Alger, sous le haut patronage du président de la République, Abdelmadjid Tebboune…"
+ },
+ {
   "id": "2026-12-26-08h00",
   "libelle": "samedi 26 décembre 2026, 8 h",
   "total": 16,
